@@ -5,6 +5,8 @@
 The desktop test resulted in a score of 62
 from the diagnostics, it seems like a lot can be done with the "speed index" and "total blocking time" to improve the performance.
 
+
+
 <img src="https://github.com/christoph3r3w/break-the-web/assets/144007933/cd01c166-11ae-4088-a5ef-08e58ffeb2fb" alt="drawing" width="600"/>
 
 <img src="https://github.com/christoph3r3w/break-the-web/assets/144007933/0ccc9f7f-cc29-4a25-a83d-5abf81c8435b" alt="drawing" width="600"/>
