@@ -2,7 +2,7 @@
 
 * Desktop
 
-The desktop test resulted in a score of 62
+The desktop test resulted in a score of 62.
 from the diagnostics, it seems like a lot can be done with the "speed index" and "total blocking time" to improve the performance.
 
 
@@ -18,7 +18,7 @@ from the diagnostics, it seems like a lot can be done with the "speed index" and
 
 * Mobile
 
-The mobile test resulted in a low score of 37
+The mobile test resulted in a low score of 37.
 it seems that all the core web vitals need to be worked on, especially reducing some of the file sizes
 
 <img src="https://github.com/christoph3r3w/break-the-web/assets/144007933/84ecb9ce-e5d1-4896-b493-f7f8d1b71d0f" alt="drawing" width="700"/>
@@ -32,7 +32,7 @@ it seems that all the core web vitals need to be worked on, especially reducing 
 
 I did this test by turning on a system-wide filter of grayscale and tested to see if I could still browse through the browsers
 
-Reddit
+### Reddit
 The site is predominantly white and black with some orange accent colors. This ensures a high contrast ratio. and this translated well with the grayscale filter on.
 
 <img src="https://github.com/christoph3r3w/break-the-web/assets/144007933/6395f17e-3acc-40d3-8ec7-986bf416fa14" alt="drawing" width="40%"/>
@@ -40,7 +40,7 @@ The site is predominantly white and black with some orange accent colors. This e
 
 
 
-## NOS
+### NOS
 the site is mostly white with red accents, ensuring a high contrast ratio. and this translates well with the grayscale filter on.
 
 
@@ -50,7 +50,7 @@ the site is mostly white with red accents, ensuring a high contrast ratio. and t
 <img src="https://github.com/christoph3r3w/break-the-web/assets/144007933/baddf25a-9d12-4fdd-96c5-5162c2480f1d" alt="drawing" width=""/>
 
 
-## medium 
+### medium 
 
 Same as "NOS" the site is mostly white, ensuring a strong contrast ratio that remains effective even when viewed through a grayscale filter.
 
